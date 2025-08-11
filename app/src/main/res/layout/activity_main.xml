@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <VideoView
+        android:id="@+id/videoBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+        <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="40dp"
+            android:background="#80000000"
+        android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="245dp"
+                android:layout_height="148dp"
+                android:src="@drawable/img_1"/>
+
+            <TextView
+                android:id="@+id/Registerapp"
+                android:layout_width="553dp"
+                android:layout_height="78dp"
+                android:text="Weather app"
+                android:textColor="@color/black"
+                android:textSize="40dp"
+                android:textAlignment="center"
+                android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/cityET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter city"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginTop="40dp"/>
+            <EditText
+                android:id="@+id/stateET"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter State code"
+                android:textColorHint="@color/black"
+                android:textColor="@color/black"
+                android:background="@android:drawable/edit_text"
+                android:padding="12dp"
+                android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/countryET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter country code (e.g. IN)"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/pincodeET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter pincode (optional)"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Get Weather"
+            android:textColorLink="@color/black"
+            android:layout_marginTop="20dp"
+            android:background="@android:color/holo_blue_dark"
+            android:textColor="#FFFFFF"/>
+
+        <ProgressBar
+            android:id="@+id/pr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/dataTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:text="Weather info will appear here"
+            android:layout_marginTop="30dp"
+            android:gravity="center"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
+
